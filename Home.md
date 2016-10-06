@@ -3,3 +3,8 @@
 **Large grain entity modules**:  Users  Tests  Questions
 
 **Large grain functional modules**:  Measure User Progress  Create Test  Create Question  Grade Test
+
+**Schedule for Completion:**
+October: Complete All Entity Modules and Complete Basic (starter) Create Question module
+November: Complete (full) Create Test Module and Grade Test Module
+December: Complete Measure User Progress Module and enhance Create Question Module
